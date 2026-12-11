@@ -2,6 +2,9 @@
 
 A responsive front-end city guide web application for **Făgăraș** and **Țara Făgărașului** (Brașov County, Romania), built using pure **HTML5**, **CSS3**, and vanilla **JavaScript (DOM manipulation only)** with no backend server, frameworks, or external libraries.
 
+- **Live Website:** https://catacoada95.github.io/Fagaras_City_Guide/
+- **GitHub Repository:** https://github.com/CataCoada95/Fagaras_City_Guide
+
 ## Features
 - **Multi-Page Navigation:** Responsive header and mobile/dropdown menu linking across Home, Attractions, Attraction Details, Dining, Leisure & Maps, My Places (Favourites), About & Travel, and Contact & Council.
 - **Attractions & Dynamic Details:** Browse local landmarks, river activities, mountain routes, and historic villages, filter by category, search by keyword, and view full attraction details (including image zoom lightbox and optional local video clips).

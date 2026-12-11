@@ -531,3 +531,21 @@ document.addEventListener("DOMContentLoaded", () => {
   initDetails();
   initContact();
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+  const bgColors = [
+    "#c7e2d7", // Fresh mountain mint
+    "#cde2f3", // Clear Olt river blue
+    "#dbd0bc", // Warm stone sand
+    "#d4e2c5"  // Soft meadow sage
+  ];
+
+  let currentBgIndex = 0;
+
+  setInterval(function () {
+    currentBgIndex = (currentBgIndex + 1) % bgColors.length;
+    const nextColor = bgColors[currentBgIndex];
+    document.documentElement.style.setProperty("--bg-page", nextColor);
+    document.body.style.backgroundColor = nextColor;
+  }, 5000);
+});

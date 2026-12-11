@@ -967,3 +967,17 @@ a:hover {
     padding-bottom: 92px;
   }
 }
+
+header,
+.site-header,
+.top-header {
+  background-color: #e6f2ef !important;
+  border-bottom: 1px solid #cde2dc;
+}
+
+/* === Final Update: Smooth Whole-Site Background Transition === */
+body,
+main,
+.hero {
+  transition: background-color 2.5s ease;
+}

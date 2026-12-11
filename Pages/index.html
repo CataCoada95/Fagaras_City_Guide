@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Făgăraș and Țara Făgărașului in Brașov County, Romania: interactive street map with attraction markers, Făgăraș Citadel, Olt River, Făgăraș Mountains, Bâlea Lake, and Viscri.">
+  <title>Făgăraș City Guide | Interactive Map &amp; All Attractions</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M10 48 L26 20 L38 38 L46 26 L56 48 Z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Făgăraș<span>Guide</span></a>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="attractions.html">Attractions</a></li>
+          <li><a href="leisure-dining.html">Dining &amp; Leisure</a></li>
+          <li><a href="favourites.html">My Places (<span id="nav-fav-count">0</span>)</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="places-strip" aria-label="Quick Links to All Places">
+      <div class="container places-strip-inner">
+        <span class="places-strip-label">All Places:</span>
+        <a href="attraction-details.html?id=citadel">Făgăraș Citadel</a>
+        <a href="attraction-details.html?id=olt-river">Olt River</a>
+        <a href="attraction-details.html?id=mountains">Făgăraș Mountains</a>
+        <a href="attraction-details.html?id=balea-lake">Bâlea Lake</a>
+        <a href="attraction-details.html?id=sheepfold">Hills &amp; Sheepfold</a>
+        <a href="attraction-details.html?id=viscri">Viscri Village</a>
+        <a href="leisure-dining.html">Laguna Albastră &amp; Dining</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-split">
+        <div class="hero-map-card js-interactive-map" aria-label="Interactive Făgăraș Attractions Map">
+          <div class="map-card-top">
+            <h2>Făgăraș Attractions Map</h2>
+            <span class="map-card-hint">Click any marker to preview</span>
+          </div>
+
+          <div class="street-map-stage">
+            <iframe
+              title="Interactive Street Map of Făgăraș and Țara Făgărașului"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=24.5500%2C45.5500%2C25.2000%2C46.1200&amp;layer=mapnik"
+              loading="lazy"></iframe>
+            <div class="map-pins-overlay"></div>
+          </div>
+
+          <div class="map-preview-bar"></div>
+        </div>
+
+        <div class="hero-intro">
+          <span class="hero-kicker">Țara Făgărașului &bull; Brașov County &bull; Romania</span>
+          <h1>Discover Făgăraș Citadel, the Olt River &amp; Alpine Peaks</h1>
+          <p>Click any marker on the map or scroll straight down to explore all top sights, mountain routes, and local dining in one clear guide.</p>
+          <div class="hero-buttons">
+            <a href="#all-attractions" class="btn btn-primary">See All Attractions</a>
+            <a href="leisure-dining.html" class="btn btn-secondary">Dining &amp; Pools</a>
+          </div>
+
+          <div class="stats-strip" aria-label="Făgăraș Key Facts">
+            <div class="stat-pill">
+              <strong>1310</strong>
+              <span>Citadel Founded</span>
+            </div>
+            <div class="stat-pill">
+              <strong>2,544 m</strong>
+              <span>Moldoveanu Peak</span>
+            </div>
+            <div class="stat-pill">
+              <strong>66 km</strong>
+              <span>West of Brașov</span>
+            </div>
+            <div class="stat-pill">
+              <strong>75 km</strong>
+              <span>East of Sibiu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="all-attractions" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>All Făgăraș Attractions &amp; Experiences</h2>
+          <p>Every major landmark, outdoor route, village, and leisure spot at a glance.</p>
+        </div>
+        <div id="featured-grid" class="cards-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Făgăraș City Guide, Țara Făgărașului, Brașov County, Romania</p>
+      <p>Complete visitor information, heritage routes &amp; municipal guidance.</p>
+    </div>
+  </footer>
+
+  <script src="../JS/script.js"></script>
+</body>
+</html>

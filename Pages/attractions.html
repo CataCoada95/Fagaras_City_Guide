@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse and filter all Făgăraș attractions including Făgăraș Citadel, Olt River kayaking, Făgăraș Mountains, Bâlea Lake, sheepfold walks, and Viscri.">
+  <title>Făgăraș City Guide | Attractions &amp; Landmarks</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M10 48 L26 20 L38 38 L46 26 L56 48 Z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Făgăraș<span>Guide</span></a>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html" class="active">Attractions</a></li>
+          <li><a href="leisure-dining.html">Dining &amp; Leisure</a></li>
+          <li><a href="favourites.html">My Places (<span id="nav-fav-count">0</span>)</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="places-strip" aria-label="Quick Links to All Places">
+      <div class="container places-strip-inner">
+        <span class="places-strip-label">All Places:</span>
+        <a href="attraction-details.html?id=citadel">Făgăraș Citadel</a>
+        <a href="attraction-details.html?id=olt-river">Olt River</a>
+        <a href="attraction-details.html?id=mountains">Făgăraș Mountains</a>
+        <a href="attraction-details.html?id=balea-lake">Bâlea Lake</a>
+        <a href="attraction-details.html?id=sheepfold">Hills &amp; Sheepfold</a>
+        <a href="attraction-details.html?id=viscri">Viscri Village</a>
+        <a href="leisure-dining.html">Laguna Albastră &amp; Dining</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1>Explore Attractions in Făgăraș</h1>
+        <p>Filter by category or search by keyword to find your next stop.</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="search-input" class="visually-hidden">Search attractions</label>
+        <input type="search" id="search-input" placeholder="Search (e.g. Citadel, kayak, mountains, Viscri)...">
+
+        <div class="category-filters" role="group" aria-label="Filter attractions by category">
+          <button type="button" class="filter-btn active" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Landmark">Landmark</button>
+          <button type="button" class="filter-btn" data-category="Water & Outdoor">Water &amp; Outdoor</button>
+          <button type="button" class="filter-btn" data-category="Hiking & Mountains">Hiking &amp; Mountains</button>
+          <button type="button" class="filter-btn" data-category="Heritage & Villages">Heritage &amp; Villages</button>
+        </div>
+      </div>
+
+      <p id="results-count" class="results-info"></p>
+      <div id="attractions-grid" class="cards-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Făgăraș City Guide, Țara Făgărașului, Brașov County, Romania</p>
+      <p>Complete visitor information, heritage routes &amp; municipal guidance.</p>
+    </div>
+  </footer>
+
+  <script src="../JS/script.js"></script>
+</body>
+</html>

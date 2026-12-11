@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send a visitor enquiry, view Făgăraș municipal departments, and explore the interactive city map with all attraction markers.">
+  <title>Făgăraș City Guide | Contact &amp; Local Council</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M10 48 L26 20 L38 38 L46 26 L56 48 Z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Făgăraș<span>Guide</span></a>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html">Attractions</a></li>
+          <li><a href="leisure-dining.html">Dining &amp; Leisure</a></li>
+          <li><a href="favourites.html">My Places (<span id="nav-fav-count">0</span>)</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="places-strip" aria-label="Quick Links to All Places">
+      <div class="container places-strip-inner">
+        <span class="places-strip-label">All Places:</span>
+        <a href="attraction-details.html?id=citadel">Făgăraș Citadel</a>
+        <a href="attraction-details.html?id=olt-river">Olt River</a>
+        <a href="attraction-details.html?id=mountains">Făgăraș Mountains</a>
+        <a href="attraction-details.html?id=balea-lake">Bâlea Lake</a>
+        <a href="attraction-details.html?id=sheepfold">Hills &amp; Sheepfold</a>
+        <a href="attraction-details.html?id=viscri">Viscri Village</a>
+        <a href="leisure-dining.html">Laguna Albastră &amp; Dining</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1>Contact &amp; Local Council</h1>
+        <p>Send a visitor question or check local civic services in Făgăraș.</p>
+      </div>
+
+      <div class="contact-layout">
+        <form id="enquiry-form" class="contact-form" novalidate>
+          <h2>Visitor Enquiry</h2>
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="fullName" placeholder="Your full name" required>
+            <span id="name-error" class="error-msg" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <span id="email-error" class="error-msg" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Your question (at least 15 characters)..." required></textarea>
+            <span id="message-error" class="error-msg" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Enquiry</button>
+          <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+
+        <aside class="info-card">
+          <h2>Făgăraș Municipality</h2>
+          <div class="council-grid">
+            <div class="council-dept">
+              <h3>City Hall</h3>
+              <p>Piața Republicii 1 — civic services and public notices.</p>
+            </div>
+            <div class="council-dept">
+              <h3>Citadel Museum</h3>
+              <p>Strada Mihai Viteazul 1 — exhibitions and visiting hours.</p>
+            </div>
+            <div class="council-dept">
+              <h3>Urbanism</h3>
+              <p>Local roads, parks, and town infrastructure.</p>
+            </div>
+            <div class="council-dept">
+              <h3>Tourism Office</h3>
+              <p>Routes across Țara Făgărașului and mountain safety.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="map-section" aria-labelledby="contact-map-heading">
+        <div class="info-card js-interactive-map">
+          <div class="map-card-top" style="margin-bottom: 0.75rem;">
+            <h2 id="contact-map-heading" style="margin-bottom: 0;">Făgăraș Street Map &amp; All Attractions</h2>
+            <span class="map-card-hint">Click any marker to preview</span>
+          </div>
+
+          <div class="street-map-stage contact-map-stage">
+            <iframe
+              title="Interactive street map of Făgăraș with all attraction markers"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=24.5500%2C45.5500%2C25.2000%2C46.1200&amp;layer=mapnik"
+              loading="lazy"></iframe>
+            <div class="map-pins-overlay"></div>
+          </div>
+
+          <div class="map-preview-bar" style="margin-top: 0.75rem;"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Făgăraș City Guide, Țara Făgărașului, Brașov County, Romania</p>
+      <p>Complete visitor information, heritage routes &amp; municipal guidance.</p>
+    </div>
+  </footer>
+
+  <script src="../JS/script.js"></script>
+</body>
+</html>
